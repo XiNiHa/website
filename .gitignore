@@ -59,6 +59,7 @@ typings/
 
 dist/
 .astro/
+.cloudflare/
 
 # Yarn
 yarn-error.log

@@ -19,7 +19,7 @@ const SmoothIcon: Component<Props> = props => {
   return (
     <span class={props.class}>
       <img
-        src={visible() ? props.iconUrl : undefined}
+        src={props.iconUrl}
         alt={props.iconAlt}
         class={'h-full transition-opacity duration-500 print:opacity-100 ' + props.iconClassName}
         classList={{

@@ -8,8 +8,6 @@ stack:
   - Solid
   - Rust
   - Temporal
-  - DataFusion
-  - StarRocks
   - Kubernetes
   - Terraform
   - OpenTelemetry
