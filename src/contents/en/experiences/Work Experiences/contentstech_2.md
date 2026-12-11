@@ -37,7 +37,8 @@ platform—from discovery and codebase unification to observability and gradual 
   I also deployed an OpenTelemetry, ClickHouse, and Grafana stack unifying traces, metrics,
   logs, and alerts across new workloads and legacy EC2/RDS, PHP, and Java services.
   With it, I tracked incidents and shadow validation status in real time during the cutover
-  and tuned concurrency based on aggregate per-DSP throughput (bytes, tracks, releases).
+  and tuned concurrency from aggregate per-DSP throughput (bytes, tracks, releases),
+  improving throughput by 8x+ on a migrated DSP with no per-job upload speed degradation.
 - **Led inherited legacy discovery and delivery server codebase unification**
   The externally inherited AWS infrastructure and PHP delivery servers lacked documentation
   and had resources and code fragmented across servers, making safe operations and migration
